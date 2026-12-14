@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit: AI Words, aiwords.si",
-  "lastChecked": "2026-12-07",
+  "lastChecked": "2026-12-14",
   "wordsPerToken": 0.75,
   "humanWordsPerDay": 100000000000000,
   "volume": [
@@ -136,6 +136,20 @@
           "unit": "tokens/month",
           "note": "October 2026 monthly total",
           "source": "https://openrouter.ai/data/october-2026"
+        },
+        {
+          "date": "2026-11-09",
+          "value": 182000000000000.0,
+          "unit": "tokens/week",
+          "note": "week of 9 Nov 2026",
+          "source": "https://openrouter.ai/state-of-ai/2026"
+        },
+        {
+          "date": "2026-11-23",
+          "value": 250000000000000.0,
+          "unit": "tokens/week",
+          "note": "last full week of November 2026",
+          "source": "https://openrouter.ai/state-of-ai/2026"
         }
       ]
     }
